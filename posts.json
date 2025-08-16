@@ -1,0 +1,209 @@
+[
+  {
+    "id": 1,
+    "title": "Royal Enfield: The Inspiring Journey",
+    "date": "Jan 25, 2025",
+    "author": "Emran Khan",
+    "duration": "2 min read",
+    "content": "The inception of the two wheeler Royal Enfield dates back to 1901, originating in England. In 1943, they made the parachute Enfield bike during the war. Later, in 1949, the Madras Company became the official importer of Royal Enfield in India.",
+    "details": [
+      "Royal Enfield is now the talk of the town in Bangladesh. The pros and cons of Royal Enfield are pervasive among the young generation. As a bike enthusiast, I have an enormous amount of fascination for Royal Enfield. While watching some documentaries, I discovered a few interesting things that every bike enthusiast should know about it.",
+      "The inception of the two wheeler Royal Enfield dates back to 1901, originating in England. In 1943, they made the parachute Enfield bike during the war. Later, in 1949, the Madras Company became the official importer of Royal Enfield in India. Eventually, the England based company ceased to exist due to several reasons, and the Indian company fully took over Royal Enfield.",
+      "Long story short, a company like Royal Enfield had to go through moments of despair and even bankruptcy. In the 2000s, a young CEO, Siddhartha Lal, took charge to prevent Royal Enfield from dying out.",
+      "The interesting part of the story begins here. Siddhartha Lal, the CEO, was the son of Vikram Lal, the Managing Director of Eicher Motors. He was affluent only 26 years old but he had a remarkable mindset. Instead of adopting a typical corporate approach, he went on bike rides all over India to figure out the underlying problems Royal Enfield bikes faced. He focused on minimizing the cost of bike services and spare parts. His hands-on attitude truly inspired everyone. He could have embraced a lavish and complacent life, but instead, he chose to ride and identify the issues firsthand.",
+      "In life, success comes to those who step out of their comfort zone, and the story of Royal Enfield is a perfect example of turning challenges into opportunities."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "ATM and React Side Effects",
+    "date": "May 16, 2025",
+    "author": "Emran Khan",
+    "duration": "2 min read",
+    "content": "Today in the morning, I went to the nearest ATM machine to withdraw some money. I withdrew some money. As usual, I entered the amount and pushed the button.",
+    "details": [
+      "Today in the morning, I went to the nearest ATM to withdraw some money. I withdrew some money. As usual, I entered the amount and pushed the button.",
+      "Then it asked me, “Do you want to withdraw any more amount?” My answer was no. Again asked me “Do you want to get a receipt?” My answer was no.",
+      "Then I picked up the money and purchased some household items from the local market. A very usual story for all of us, right?",
+      "But when I was coming home, I realized it works like React side effects. When I pushed the button just to withdraw money that was kind of like a pure function.",
+      "But the machine, or the server, or the system wanted to provide me some extra, additional information like balance info, receipt, next withdrawal option, and sending a message to my phone. These are side effects, because they happen outside of my original input.",
+      "Then I realized, nothing is outside of our life. Everything is deeply connected to our life. Especially programming it's inevitably involved in our life.",
+      "Maybe that’s one of the reasons I love it so much.",
+      "Thank you for reading my today's small story. Hope you feel the same way. :)"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "How AI Can Be Leveraged Effectively for Studying or Learning",
+    "author": "Emran Khan",
+    "date": "Jan 16, 2025",
+    "duration": "2 min read",
+    "content": "Very often, we encounter the controversial idea that using AI is not good. Students are admonished sternly by teachers or advisers not to use AI for academics. However, there are some pro tips to leverage AI to decipher someone’s potential.",
+    "details": [
+      "Very often, we encounter the controversial idea that using AI is not good. Students are admonished sternly by teachers or advisers not to use AI for academics. However, there are some pro tips to leverage AI to decipher someone’s potential.",
+      "Sometimes, students are overwhelmed with heavy tasks. As a result, they procrastinate a lot and try to find cheap ways to get the task done. Spontaneously, they rely on AI completely without truly engaging in the learning process, which ultimately does more harm than good. Such reliance on AI dwindles their creativity, problem solving skills, and ability to think deeply.",
+      "Let me share my approach while I learn something. No matter how easy or abstruse the topic is, I use AI effectively for learning. I take AI as my friend, teacher, and guide to help me learn.",
+      "Suppose I get stuck on a particular subject or programming concept I usually don’t ask for the solution but instead request hints, ideas, or alternative approaches. I seek answers from AI consistently until I receive a comprehensible one. Sometimes, I ask, 'Explain this to an eight year old boy.' AI provides me with a fraction of the solution, and I use my brain to solve the rest. Once I understand the solution, I explain it back to AI in my own words, which helps clarify my understanding and reinforces repetition.",
+      "I know the learning curve is different for individuals. Some of us prefer more visual representations, while others rely on text-based learning. No matter what, we should not succumb to AI but leverage it to learn faster. Otherwise, we risk being replaced by AI sooner or later.",
+      "Note: I’m not an expert. I’m sharing my approaches only. You may come up with better approach. Please feel free to share your thoughts. Thank you."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "How JavaScript Works Behind the Scenes",
+    "author": "Emran Khan",
+    "date": "Aug 15, 2025",
+    "duration": "2 min read",
+    "content": "Unfortunately, your operating system does not understand JavaScript because it is a high-level language.",
+    "details": [
+      "Unfortunately, your operating system does not understand JavaScript because it is a high-level language.",
+      "So, V8 is a JavaScript engine (lives in Chrome, Chromium based browsers, and Node.js) built with C++ that translates JS code into machine code so the OS and CPU can understand.",
+      "And the translator does not translate all at once, instead it translates bit by bit this is called JIT (Just In Time) compilation.",
+      "Once translated, the instructions are stored in a big storage called the 'Heap,' which is like a big warehouse because the Call Stack has a small space to store and it only keeps track of what part of the compilation is happening.",
+      "After the translator has done its job and everything is organized, the CPU reads the translated instructions :)",
+      "Isn’t it amazing how beautifully JavaScript works behind the scenes to make everything run so smoothly?"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Interesting Facts About JavaScript Before ES6",
+    "author": "Emran Khan",
+    "date": "June 16, 2025",
+    "duration": "1 min read",
+    "content": "Before ES6, declaring a variable without a keyword created a global variable, which could lead to bugs and confusion.",
+    "details": [
+      "What happens if a JavaScript developer declares a variable without a keyword?",
+      "For example: userName = 'Emran'",
+      "If you check this in the console, it shows the value. But behind the scenes, JavaScript treats this as a global variable.",
+      "That means it can be accessed from anywhere, which is not safe.",
+      "This happens because JavaScript has a big global object tree called window in browsers. Almost everything can be accessed through window.",
+      "For example, you can do: console.log(window.userName)",
+      "So, what's the problem?",
+      "Suppose later you declare: var userName = 'Khan'",
+      "Now, which value will JavaScript use, the one on window or the var one? JavaScript can get confused.",
+      "This can cause confusion and bugs because you end up with two variables with the same name but different values, one created implicitly as a global, and one declared with var.",
+      "That's why ES6 introduced let and const to avoid problems like this by making scope clearer and giving errors when variables are used incorrectly.",
+      "To get rid of these issues, strict mode is a great savior. It forces you to declare variables properly and throws errors when you forget, helping you write safer and cleaner JavaScript code.",
+      "Do you still use var keyword for holding javaScript variables?"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "React createRoot vs ReactDOM Explained with Eid Analogy",
+    "date": "April 10, 2025",
+    "author": "Emran Khan",
+    "duration": "1 min read",
+    "content": "React’s createRoot works like cooking in small batches during Eid, while ReactDOM is like leaving guests waiting when the kitchen is too busy.",
+    "details": [
+      "During big festivals, guests come and go in our house.",
+      "A few days ago, we were celebrating Eid and cooked good food for our guests and family.",
+      "Usually, women spend time cooking in the kitchen while men talk with the guests to greet them and keep them entertained so they don't get bored.",
+      "This made me think about React's createRoot and ReactDOM.",
+      "With createRoot, React splits the work into small pieces and updates the UI without blocking or freezing.",
+      "It is like cooking a big meal in small batches. While the women prepare food in the kitchen, the men keep guests entertained by talking and greeting them so no one feels bored or ignored and will have a smooth conversation.",
+      "But with ReactDOM, the older way, if it is busy updating something like an image or input UI (Create Virtual DOM JS tree and compare every time with the original one for each change), the interface might freeze or lag, like guests left alone and bored while the kitchen is busy.",
+      "What is your analogy on this thing? I would love to listen from you too."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "React.createElement vs JSX Explained with Childhood Card-Making Analogy",
+    "date": "April 7, 2025",
+    "author": "Emran Khan",
+    "duration": "2 min read",
+    "content": "Creating festival cards by hand was like React.createElement — manual and step by step. Today’s digital cards are like JSX — quick, clean, and beautiful.",
+    "details": [
+      "In our childhood, I remembered preparing cards during festivals and rituals was so joyful.",
+      "We used to buy colored paper and cut it by hand and then draw moon and stars and so many imaginary things and decorate the edges with stickers.",
+      "And finally, we add the name of the person who receiving the card.",
+      "And the whole room got messy. Paper everywhere. Glue on our hands. Our Mother kept admonishing and shouting on us sometimes. But we loved it. And that was kind of the version of React.createElement().",
+      "It was manual, like create Element first, then passing props (same sender name for all the cards) and then write beautiful messages :)",
+      "Ex. React.createElement(\"h1\", props(sender name), \"Happy....\")",
+      "But now those days are memories.",
+      "Today, we just open our phones, pick a nice GIF or digital card, type a message and send it in two seconds.",
+      "That's JSX. It's like (syntactic sugar) clean, quick and still delivers the same message beautifully but different ways.",
+      "What are your thoughts on this? Do you relate these things with React?"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "React is Like a Good Friend",
+    "date": "March 20, 2025",
+    "author": "Emran Khan",
+    "duration": "1 min read",
+    "content": "React is more polite and friendly than we think — it listens, waits, and only acts when asked, just like a good friend.",
+    "details": [
+      "React has feelings.",
+      "Don't be intimidated by React.",
+      "React is more friendly and polite than we think.",
+      "It does not shout.",
+      "It does not push.",
+      "It listens.",
+      "It waits.",
+      "It only acts when you ask.",
+      "It does not interfere with things outside its control.",
+      "It only focuses on the UI.",
+      "Its main job is to track change using useState.",
+      "React is so protective that it protects you from the noise of the outside world by using useEffect.",
+      "Treat React like your good friend.",
+      "Someone you can talk to about everything you need.",
+      "Thank you for reading."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "A Tale of Two Inputs: HTML vs React",
+    "date": "Feb 10, 2025",
+    "author": "Emran Khan",
+    "duration": "1 min read",
+    "content": "An HTML input is like writing on a whiteboard — the app only checks later. A React input is like a walkie-talkie — the app hears every keystroke instantly.",
+    "details": [
+      "A Tale Of Two Inputs",
+      "HTML Input (Uncontrolled)",
+      "Like writing on a whiteboard in a classroom. You walk up to the whiteboard and start writing (typing in input). The teacher (your app) is not watching you while you write. If the teacher wants to know what you wrote, they have to come up later and read it manually. The app is not involved while you're typing. It only reacts after you’re done.",
+      "React Input (Controlled)",
+      "Like using a walkie talkie to speak. As soon as you start speaking (typing), the other person (your app) hears you instantly. They can respond live. They can even interrupt, react, or send feedback right away. The app knows every letter you type, the moment you type it. This is real-time, two-way communication like a Live UI."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Why Do We Pass State as Props in React?",
+    "date": "Jan 5, 2025",
+    "author": "Emran Khan",
+    "duration": "1 min read",
+    "content": "Passing state as props in React is like parents holding property while children use it — the parent maintains control, but the child can still access what’s needed.",
+    "details": [
+      "Why do we pass state as props in React?",
+      "React is completely relevant to real life, trust me!",
+      "I grew up in Asia, and in many parts of the world, parents and children live together. One thing is common here, when parents get older, they still hold the property, and the children look after the things.",
+      "It’s not that the child is too naive to handle the property, but it’s a reflection of respect.",
+      "In React, it works the same way. The parent can pass properties (state) to the child component, but still maintains control over that state.",
+      "This way, the child component doesn’t need to worry about how or when to update the UI.",
+      "Real-project example:",
+      "Imagine a shopping cart page. The parent component holds everything like the cart items.",
+      "The Navbar (child component) wants to show the cart count.",
+      "So, the parent passes the state (cart count) as a prop to the Navbar child, so it can display the information to the user. That’s it!",
+      "For me, learning programming was always a bit scary since I don’t come from a computer science background. But in a way, that’s also been a blessing.",
+      "I always ask simple, even naive questions, and sometimes that helps me go deeper and see the beauty in programming.",
+      "What about you? How do you see programming? Do you connect it with your personal or family life? Do you feel it has a big impact on your life?"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "React is Easy and Friendly",
+    "date": "Dec 10, 2024",
+    "author": "Emran Khan",
+    "duration": "1 min",
+    "content": "React is as simple as JavaScript — friendly, flexible, and powerful for building web apps.",
+    "details": [
+      "Don't let React intimidate you. React is easy and friendly. React behaves similarly to JavaScript. The writing conventions are also the same as JavaScript.",
+      "Have you noticed we use className instead of class, and onClick instead of onclick in React? Parameters are considered as props, and variables can be compared to React state. React is as simple as JavaScript.",
+      "Think of React as your powerful weapon to build web applications. Adopting React can be a great decision and an enjoyable experience for you.",
+      "I created the same app using plain JavaScript and React. To some extent, React is more flexible. It's a simple shopping list app where the user provides input, stores it in an array, and renders the items.",
+      "I noticed that in React, we can not push things just like in JavaScript. Technically we can push but React can not render it directly. React has its own approach.",
+      "React has its own memory and virtual DOM, which makes processing and rendering faster.",
+      "However, I tried to simplify things so that new React developers can understand how React works under the hood.",
+      "Please feel free to comment and share your thoughts. I would love to listen to you. Thank you."
+    ]
+  }
+]
